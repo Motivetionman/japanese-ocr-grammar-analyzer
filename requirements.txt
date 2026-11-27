@@ -1,0 +1,10 @@
+PySide6>=6.6.0
+sudachipy>=0.6.8
+sudachidict_small>=20240409
+Pillow>=10.2.0
+requests>=2.31.0
+qasync>=0.27.1
+manga-ocr
+sentencepiece
+torchvision
+pyinstaller

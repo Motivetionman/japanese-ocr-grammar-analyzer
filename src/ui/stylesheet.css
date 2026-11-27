@@ -1,0 +1,122 @@
+/* Dark Mode & Glassmorphism Theme */
+
+QMainWindow {
+    background-color: #1E1E24;
+    color: #F8F8F2;
+}
+
+QWidget {
+    font-family: "Segoe UI", "Inter", "Meiryo", sans-serif;
+}
+
+/* Sidebar for details */
+#Sidebar {
+    background-color: #25252D;
+    border-left: 1px solid #33333F;
+}
+
+#SidebarTitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+/* Token visualization container */
+#TokenContainer {
+    background-color: #1E1E24;
+    border: none;
+}
+
+/* Word Card */
+QFrame.WordCard {
+    background-color: #2C2C35;
+    border-radius: 8px;
+    padding: 8px;
+    margin: 4px;
+    border: 1px solid #3A3A46;
+}
+
+QFrame.WordCard:hover {
+    background-color: #353542;
+    border: 1px solid #5A5A6D;
+}
+
+QLabel.Reading {
+    color: #A0A0B0;
+    font-size: 11px;
+}
+
+QLabel.Surface {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* POS Tags colors */
+QLabel.PosTag {
+    color: #FFFFFF;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* Colors based on group */
+QLabel.PosTag[colorGroup="noun"] { background-color: #007ACC; }
+QLabel.PosTag[colorGroup="verb"] { background-color: #2E8B57; }
+QLabel.PosTag[colorGroup="adjective"] { background-color: #D2691E; }
+QLabel.PosTag[colorGroup="particle"] { background-color: #C71585; }
+QLabel.PosTag[colorGroup="auxiliary"] { background-color: #8B008B; }
+QLabel.PosTag[colorGroup="adverb"] { background-color: #DAA520; }
+QLabel.PosTag[colorGroup="conjunction"] { background-color: #4682B4; }
+QLabel.PosTag[colorGroup="other"] { background-color: #696969; }
+
+/* Buttons */
+QPushButton {
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #45a049;
+}
+
+QPushButton#ClearBtn {
+    background-color: #f44336;
+}
+QPushButton#ClearBtn:hover {
+    background-color: #da190b;
+}
+
+/* Jisho Details */
+QLabel.DictionaryTerm {
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+QLabel.DictionaryReading {
+    font-size: 14px;
+    color: #A0A0B0;
+}
+
+QLabel.JLPTTag {
+    background-color: #E65100;
+    color: white;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QTextBrowser {
+    background-color: transparent;
+    color: #E0E0E0;
+    border: none;
+    font-size: 13px;
+}
